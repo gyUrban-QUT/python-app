@@ -10,7 +10,7 @@ const app = express();
 const PORT = 3000;
 
 app.use(cors());
-
+ 
 app.get('/', (req, res) => {
     const cwd = path.join(__dirname, 'backend');
     const PY = process.platform === 'win32' ? 'python' : 'python'; // change to 'python3' if needed
