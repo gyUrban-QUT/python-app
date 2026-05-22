@@ -1,0 +1,16 @@
+{"name": "job-scheduler",
+ "version": "1.0.0",
+ "description": "Python OOP + REST tutorial",
+ "main": "server.js",
+ "scripts": {
+ "server": "node server.js",
+ "run:py": "cd backend && python app.py"
+ },
+
+  "dependencies": {
+    "child_process": "^1.0.2",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "path": "^0.12.7"
+  }
+}
